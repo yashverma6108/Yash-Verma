@@ -1,2 +1,3 @@
 # Yash-Verma
-This is my first Repo
+This is my first Git Repository. <br>
+Author - Yash Verma
